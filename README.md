@@ -1,67 +1,75 @@
-# Dr. Rogério Blitz — portfolio
+# Dr. Rogério Blitz
 
-Static, English-language profile for GitHub Pages. Plain HTML, one stylesheet,
-locally hosted fonts, no build, JavaScript, cookies, analytics or third-party
-requests on page load. Dark mode follows the operating system preference.
+**Semantic interoperability & AI-ready health data**
+Ontologies · Terminologies · AI solutions · Data platforms
 
-## Preview
+[rogerioblitz.com](https://rogerioblitz.com) · [LinkedIn](https://www.linkedin.com/in/rogerio-blitz/) · [ORCID](https://orcid.org/0000-0002-4505-4593)
 
-From this directory:
+---
+
+I help hospitals, research networks and health-tech organisations make clinical
+and research data semantically interoperable, compliant with international
+standards and ready for AI. Since 2013 I have designed and delivered the
+semantic and data layers behind this – from hospital-wide clinical
+documentation in routine care and data platforms for national research
+programmes to ontologies, terminology services and LLM-based pipelines. My work
+combines architecture with hands-on engineering and is published in
+peer-reviewed journals.
+
+## Services
+
+| | |
+|---|---|
+| **Semantic interoperability & ontologies** | Terminology mappings, FHIR and ODM data models, BFO-aligned ontologies and knowledge graphs that teams can version, validate and maintain. |
+| **AI solutions, end to end** | From use case and automation design to LLM pipelines, agents, APIs and deployment – with evaluation, human review and audit trails built in. |
+| **AI-ready data platforms** | Architecture, pipelines, data products and governance that make clinical and research data usable across systems, sites and teams. |
+| **Clinical forms & assessments** | Standards-based, versioned forms and assessment instruments with persistent identifiers, reproducible scoring and terminology binding. |
+
+Engagements: review · build · part-time architecture lead · workshops and teaching (English or German).
+
+## Selected work
+
+| Project | What it is | Evidence |
+|---|---|---|
+| **Meta Mesh Ontology** | BFO-aligned semantic middleware integrating psychiatric knowledge bases; 200+ classes, 270+ alignments, 10 modules. | [doi:10.2196/96311](https://doi.org/10.2196/96311) · [GitHub](https://github.com/MetaMeshOntology/meta-mesh-ontology) |
+| **HiTOP Ontology** | Machine-readable Hierarchical Taxonomy of Psychopathology with stable identifiers and versioned factorizations. | [doi:10.5281/zenodo.24302800](https://doi.org/10.5281/zenodo.24302800) · [GitHub](https://github.com/HiTOP-Ontologies/hitop-ontology) |
+| **SMA:T** | Single-source metadata architecture generating clinical forms and interfaces from CDISC ODM; 5.8M+ modules per year, −83 % documentation time. | [doi:10.1055/s-0040-1710023](https://doi.org/10.1055/s-0040-1710023) · [doi:10.2196/26681](https://doi.org/10.2196/26681) |
+| **CHRONOS** | XML-based UI framework for clinical documentation; 9M+ documentation modules in 59 clinics. | [doi:10.3205/17gmds110](https://doi.org/10.3205/17gmds110) |
+| **JASPIS** | Standards-based service for generic form and document generation; 1.7M+ invoices in one quarter. | [doi:10.3205/17gmds117](https://doi.org/10.3205/17gmds117) |
+
+Further projects – odm-forge, the Terminology Search-Metadata API and CAIRN agents –
+are described on [rogerioblitz.com](https://rogerioblitz.com/#work); their public
+code releases are in preparation.
+
+## Standards
+
+SNOMED CT · LOINC · UMLS · ICD-10-GM · HL7 FHIR · CDISC ODM · OWL 2 · RDF · SKOS · SPARQL · BFO · SSSOM
+
+## Contact
+
+Open for freelance projects – remote, international enquiries welcome.
+Please get in touch via [LinkedIn](https://www.linkedin.com/in/rogerio-blitz/).
+Legal notice: [Imprint](https://rogerioblitz.com/imprint/) · [Privacy](https://rogerioblitz.com/privacy/)
+
+---
+
+## About this repository
+
+Source of [rogerioblitz.com](https://rogerioblitz.com), served by GitHub Pages.
+
+- Plain HTML and one stylesheet – no build step, no framework, no JavaScript.
+- Privacy by design: no cookies, no analytics, no third-party requests; fonts are self-hosted.
+- Accessible and responsive, with light and dark mode following the system setting.
+
+Local preview:
 
 ```sh
 python3 -m http.server 4173 --bind 127.0.0.1
+# open http://127.0.0.1:4173/
 ```
 
-Open http://127.0.0.1:4173/. Serve over HTTP rather than opening a file: navigation
-and asset paths are rooted at `/`.
+## License
 
-## Edit
-
-- `index.html`: identity, services, evidence and contact.
-- `imprint/index.html` and `privacy/index.html`: legal pages.
-- `404.html`: error page.
-- `assets/css/site.css`: local font declarations, design tokens and responsive rules.
-- Shared navigation and footer are repeated in all four HTML files; update each copy.
-- Mobile table labels are explicit `data-label` attributes; keep them consistent
-  with the column headings. The table uses CSS only and remains a real table.
-- Fonts: Latin WOFF2 from `@fontsource/instrument-sans@5.2.8` and
-  `@fontsource/jetbrains-mono@5.2.8`. OFL licences are in `assets/fonts/`.
-
-## Required owner details before publishing
-
-Do not publish the current placeholder values. Replace:
-
-- Personal GitHub profile: https://github.com/rogerioblitz (set).
-- Public CAIRN and Terminology Search-Metadata API repository URLs: currently
-  shown as releases in preparation, without broken placeholder links.
-- ORCID is verified and set to `https://orcid.org/0000-0002-4505-4593`.
-- Domain `rogerioblitz.com` is set in canonical/Open Graph URLs, `robots.txt`,
-  `sitemap.xml` and `CNAME`. The imprint email uses the same domain.
-- Still open: highlighted postal address and VAT details in the imprint.
-  Remove the VAT section when not applicable.
-
-Keep the legal copy subject to owner review before go-live. GitHub and ORCID
-links have no yellow background; yellow placeholders are reserved for missing
-legal details. Add the personal GitHub profile to navigation, footer and Person
-structured data once verified.
-
-## Deploy to GitHub Pages
-
-This repository is intended for a user site (`<user>.github.io`) or a custom domain
-served at `/`. A project site under `/<repository>/` requires changing root-relative
-links and asset paths throughout the HTML files before deployment.
-
-1. Fill the owner details above and review the legal pages.
-2. Run the workspace's pre-publication check from the workspace root:
-   `tools/prepublish-check.sh repos/portfolio`. Install gitleaks first. The current
-   placeholder email and upstream font-author licence addresses are expected
-   email scan findings; review these deliberately, without removing licence notices.
-3. Create the selected GitHub repository, commit and push `main`.
-4. In Settings → Pages choose **Deploy from a branch**, **main**, **/ (root)**.
-   `.nojekyll` is included. There is no dependency installation or build step.
-5. For a custom domain, add `CNAME`, configure DNS and enable **Enforce HTTPS**.
-6. Recheck the deployed origin and link the website from LinkedIn.
-
-## Verification
-
-See `VALIDATION.md` for local checks and remaining release checks.
+Content © 2026 Dr. Rogério Blitz, licensed under [CC BY 4.0](LICENSE).
+Instrument Sans and JetBrains Mono are bundled under the SIL Open Font License 1.1
+([assets/fonts/](assets/fonts/)).
