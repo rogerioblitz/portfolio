@@ -31,7 +31,7 @@ and asset paths are rooted at `/`.
 
 Do not publish the current placeholder values. Replace:
 
-- Personal GitHub profile URL: currently omitted until supplied and verified.
+- Personal GitHub profile: https://github.com/rogerioblitz (set).
 - Public CAIRN and Terminology Search-Metadata API repository URLs: currently
   shown as releases in preparation, without broken placeholder links.
 - ORCID is verified and set to `https://orcid.org/0000-0002-4505-4593`.
