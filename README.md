@@ -34,12 +34,13 @@ Engagements: review · build · part-time architecture lead · workshops and tea
 | **Meta Mesh Ontology** | BFO-aligned semantic middleware integrating psychiatric knowledge bases; 200+ classes, 270+ alignments, 10 modules. | [doi:10.2196/96311](https://doi.org/10.2196/96311) · [GitHub](https://github.com/MetaMeshOntology/meta-mesh-ontology) |
 | **HiTOP Ontology** | Machine-readable Hierarchical Taxonomy of Psychopathology with stable identifiers and versioned factorizations. | [doi:10.5281/zenodo.24302800](https://doi.org/10.5281/zenodo.24302800) · [GitHub](https://github.com/HiTOP-Ontologies/hitop-ontology) |
 | **SMA:T** | Single-source metadata architecture generating clinical forms and interfaces from CDISC ODM; 5.8M+ modules per year, −83 % documentation time. | [doi:10.1055/s-0040-1710023](https://doi.org/10.1055/s-0040-1710023) · [doi:10.2196/26681](https://doi.org/10.2196/26681) |
-| **CHRONOS** | XML-based UI framework for clinical documentation; 9M+ documentation modules in 59 clinics. | [doi:10.3205/17gmds110](https://doi.org/10.3205/17gmds110) |
-| **JASPIS** | Standards-based service for generic form and document generation; 1.7M+ invoices in one quarter. | [doi:10.3205/17gmds117](https://doi.org/10.3205/17gmds117) |
+| **CHRONOS** | XML-based UI framework for clinical documentation; 9M+ documentation modules in 59 clinics. | [doi:10.3205/17gmds110](https://doi.org/10.3205/17gmds110) · [doi:10.5281/zenodo.24773345](https://doi.org/10.5281/zenodo.24773345) · [GitHub](https://github.com/rogerioblitz/chronos) |
+| **JASPIS** | Standards-based service for generic form and document generation; 1.7M+ invoices in one quarter. | [doi:10.3205/17gmds117](https://doi.org/10.3205/17gmds117) · [doi:10.5281/zenodo.24778479](https://doi.org/10.5281/zenodo.24778479) · [GitHub](https://github.com/rogerioblitz/jaspis) |
+| **CAIRN agents** | Composable Agents for Integrity, Reproducibility & Norms: 16 production-tested Claude Code subagents and an advisory-board skill; Apache-2.0. | [GitHub](https://github.com/rogerioblitz/cairn-agents) |
 
-Further projects – odm-forge, the Terminology Search-Metadata API and CAIRN agents –
-are described on [rogerioblitz.com](https://rogerioblitz.com/#work); their public
-code releases are in preparation.
+Further projects – odm-forge and the Terminology Search-Metadata API – are
+described on [rogerioblitz.com](https://rogerioblitz.com/#work); their public code
+releases are in preparation.
 
 ## Standards
 
