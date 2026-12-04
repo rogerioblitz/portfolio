@@ -153,3 +153,5 @@ h2 small a{color:var(--acc)}
 td.c a{display:block;width:fit-content}
 td.c .au{display:block;color:var(--mute);font-size:12.5px;margin:1px 0 6px}
 .li-links{display:flex;flex-wrap:wrap;gap:6px 20px}
+@media (max-width:760px){footer{gap:6px 16px}footer span{flex-basis:100%}}
+@media (max-width:360px){footer{column-gap:12px}}
