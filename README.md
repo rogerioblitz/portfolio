@@ -37,11 +37,8 @@ Engagements: review · build · part-time architecture lead · workshops and tea
 | **CHRONOS** | XML-based UI framework for clinical documentation; 9M+ documentation modules in 59 clinics. | [doi:10.3205/17gmds110](https://doi.org/10.3205/17gmds110) · [doi:10.5281/zenodo.24773345](https://doi.org/10.5281/zenodo.24773345) · [GitHub](https://github.com/rogerioblitz/chronos) |
 | **JASPIS** | Standards-based service for generic form and document generation; 1.7M+ invoices in one quarter. | [doi:10.3205/17gmds117](https://doi.org/10.3205/17gmds117) · [doi:10.5281/zenodo.24778479](https://doi.org/10.5281/zenodo.24778479) · [GitHub](https://github.com/rogerioblitz/jaspis) |
 | **Monvenance** | Clinical forms from one spec: CDISC ODM, FHIR Questionnaire and REDCap, stable identifiers, scoring and version diffs; proprietary software, documented spec. | [Website](https://rogerioblitz.github.io/monvenance/) · [GitHub](https://github.com/rogerioblitz/monvenance) |
+| **Terminology Search-Metadata API** | LLM service preparing assessment items for SNOMED CT, UMLS and LOINC mapping: search phrases, synonyms, exclusions and hints, never codes; AGPL-3.0 with commercial licence option. | [Docs](https://rogerioblitz.github.io/terminology-search-metadata-api/) · [GitHub](https://github.com/rogerioblitz/terminology-search-metadata-api) |
 | **CAIRN agents** | Composable Agents for Integrity, Reproducibility & Norms: 16 production-tested Claude Code subagents and an advisory-board skill; Apache-2.0. | [GitHub](https://github.com/rogerioblitz/cairn-agents) |
-
-The Terminology Search-Metadata API is described on
-[rogerioblitz.com](https://rogerioblitz.com/#work); its public code release is in
-preparation.
 
 ## Standards
 
